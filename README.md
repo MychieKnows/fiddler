@@ -9,5 +9,7 @@ mir jan 1
 tag sept 24
 itik sept 13
 nal sept 11
-
+nao
 nix july 16
+saturn 27
+leory oct 7
