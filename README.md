@@ -15,9 +15,9 @@ itik sept 13
 
 nal sept 11
 
-nao
-
 nix july 16
+
+nao june 28
 
 saturn 27
 
