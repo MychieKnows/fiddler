@@ -15,7 +15,7 @@ itik sept 13
 
 nal sept 11
 
-31 august
+ryo bas31 august
 
 cal sept 20
 
